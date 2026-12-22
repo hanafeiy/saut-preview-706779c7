@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!--
+    If you are serving your web app in a path other than the root, change the
+    href value below to reflect the base path you are serving from.
+
+    The path provided below has to start and end with a slash "/" in order for
+    it to work correctly.
+
+    For more details:
+    * https://developer.mozilla.org/en-US/docs/Web/HTML/Element/base
+
+    This is a placeholder for base href that will be replaced by the value of
+    the `--base-href` argument provided to `flutter build`.
+  -->
+  <base href="/saut-preview-706779c7/">
+
+  <meta charset="UTF-8">
+  <meta content="IE=Edge" http-equiv="X-UA-Compatible">
+  <meta name="description" content="SAUT (صوت) — SOUND WITH PURPOSE. Premium audio streaming platform for reviewed audio content.">
+
+  <!--
+    Uncomment the tag below to lay the app out underneath the parts of the
+    screen that the device obstructs, such as a display cutout, the rounded
+    corners of the screen, or a home indicator.
+
+    Without it, the browser keeps the app clear of them, and `SafeArea` and
+    `MediaQuery.paddingOf` report no padding. With it, the app covers the whole
+    screen, and it is up to the app to keep its own content out of the way,
+    which is what `SafeArea` is for.
+  -->
+  <!-- <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"> -->
+
+  <!-- iOS meta tags & icons -->
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <meta name="apple-mobile-web-app-title" content="SAUT">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="favicon.png"/>
+
+  <title>SAUT (صوت) — Sound with Purpose</title>
+
+  <!-- Link previews. A shared SAUT link should read as a real page in
+       WhatsApp and Telegram, not a bare URL. Per-track previews are served by
+       api/track.js; these are the site-wide defaults. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="SAUT">
+  <meta property="og:title" content="صوت — آيات وأدعية قصيرة">
+  <meta property="og:description" content="مقاطع صوتية قصيرة، بدون موسيقى، تُراجع قبل النشر. استمع، احفظ، وشارك من تحتاجه.">
+  <meta property="og:image" content="https://saut-app.vercel.app/icons/Icon-512.png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:url" content="https://saut-app.vercel.app/">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="صوت — آيات وأدعية قصيرة">
+  <meta name="twitter:description" content="مقاطع صوتية قصيرة، بدون موسيقى، تُراجع قبل النشر.">
+  <meta name="twitter:image" content="https://saut-app.vercel.app/icons/Icon-512.png">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <!--
+    You can customize the "flutter_bootstrap.js" script.
+    This is useful to provide a custom configuration to the Flutter loader
+    or to give the user feedback during the initialization process.
+
+    For more details:
+    * https://docs.flutter.dev/platform-integration/web/initialization
+  -->
+  <style>
+    body { margin: 0; background: #0d0d0f; }
+    #saut-boot { position: fixed; inset: 0; z-index: 9999; display: grid;
+      place-content: center; padding: 28px; text-align: center; color: #f4f5fa;
+      background: radial-gradient(ellipse at top, #1c293f 0, #11121b 42%, #0d0d0f 80%);
+      font: 16px/1.65 system-ui, sans-serif; }
+    #saut-boot h1 { font-size: 26px; letter-spacing: 3px; margin: 16px 0; }
+    #saut-boot p { max-width: 350px; margin: 12px auto 22px; }
+    #saut-boot .wave { display: flex; align-items: center; justify-content: center;
+      gap: 5px; height: 56px; }
+    #saut-boot .wave i { background: currentColor; width: 5px; border-radius: 8px; height: 18px; }
+    #saut-boot .wave i:nth-child(2), #saut-boot .wave i:nth-child(4) { height: 34px; }
+    #saut-boot .wave i:nth-child(3) { height: 50px; }
+    #saut-boot button { font: inherit; font-weight: 600; background: #5e9bff;
+      color: #080b13; border: 0; border-radius: 28px; padding: 10px 26px;
+      cursor: pointer; justify-self: center; }
+    #saut-boot button[hidden] { display: none; }
+    #saut-boot button:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+  </style>
+  <main id="saut-boot" aria-label="SAUT">
+    <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <h1>SAUT</h1>
+    <p id="saut-boot-message" role="status" aria-live="polite">Opening SAUT…</p>
+    <button id="saut-boot-retry" type="button" hidden>Reload</button>
+    <noscript>SAUT needs JavaScript to play audio. Enable JavaScript, then reload.</noscript>
+  </main>
+  <script src="boot.js"></script>
+</body>
+</html>

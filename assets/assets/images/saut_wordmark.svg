@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 180" width="600" height="180">
+  <defs>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#E2E8F0" />
+    </linearGradient>
+    <linearGradient id="accentG" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#8BB8FF" />
+      <stop offset="100%" stop-color="#5E9BFF" />
+    </linearGradient>
+  </defs>
+
+  <!-- SAUT English Wordmark -->
+  <text x="50" y="105" font-family="Inter, -apple-system, sans-serif" font-size="82" font-weight="800" letter-spacing="14" fill="url(#textGrad)">SAUT</text>
+
+  <!-- Arabic Typography -->
+  <text x="360" y="102" font-family="'Noto Sans Arabic', 'Segoe UI', Tahoma, sans-serif" font-size="74" font-weight="700" fill="url(#accentG)">صوت</text>
+
+  <!-- Tagline -->
+  <text x="55" y="148" font-family="Inter, -apple-system, sans-serif" font-size="16" font-weight="600" letter-spacing="6" fill="#8E8E93">SOUND WITH PURPOSE.</text>
+</svg>
